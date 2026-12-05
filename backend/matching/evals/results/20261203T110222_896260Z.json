@@ -1,0 +1,60 @@
+{
+  "encoder": "local",
+  "suite": "all",
+  "labelled_pairs": 100,
+  "retrieval": {
+    "bm25": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9473,
+      "p95_ms": 8.92
+    },
+    "dense": {
+      "precision_at_5": 0.64,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9574,
+      "p95_ms": 1.41
+    },
+    "hybrid": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9579,
+      "p95_ms": 1.56
+    },
+    "evidence": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9935,
+      "p95_ms": 1.48
+    }
+  },
+  "calibration": {
+    "held_out": 50,
+    "high_confidence": 8,
+    "relevant_at_high_confidence": 1,
+    "brier": 0.0296
+  },
+  "duplicates": {
+    "labelled": 15,
+    "flagged": 15,
+    "true_positives": 15,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "agent": {
+    "tasks": 20,
+    "passed": 20,
+    "success_rate": 1.0,
+    "provider_assisted": 0
+  },
+  "parsing": {
+    "status": "skipped without --live"
+  },
+  "commit": null,
+  "prompts": [
+    "agent-v1",
+    "parse-v1",
+    "rerank-v1"
+  ],
+  "timestamp": "2026-12-03T11:02:22.896260+00:00"
+}

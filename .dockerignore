@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.agents
+.codex
+.venv
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/.pytest_cache
+**/evals/results
+**/*.db*
+backend/tests
+verification-harness

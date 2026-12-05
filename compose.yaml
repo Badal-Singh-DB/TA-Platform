@@ -1,0 +1,15 @@
+services:
+  talent:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8000"
+    environment:
+      TA_DEMO: "true"
+      TA_SECURE_COOKIES: "false"
+      TA_DATABASE_URL: sqlite:////var/lib/talent/demo.db
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+    volumes:
+      - talent-demo:/var/lib/talent
+volumes:
+  talent-demo:
+

@@ -1,0 +1,870 @@
+[
+  {
+    "id": "J01",
+    "text": "Hiring a Data Engineer in Pune. Seniority: Mid. Minimum 3 years of relevant work. Required: Python, SQL, Airflow, Spark. Preferred: Snowflake, dbt, Kafka. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Data Engineer",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Spark"
+      ],
+      "preferred_skills": [
+        "Snowflake",
+        "dbt",
+        "Kafka"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J02",
+    "text": "Hiring a Platform Engineer in Bengaluru. Seniority: Mid. Minimum 3 years of relevant work. Required: Kubernetes, Terraform, AWS, Docker. Preferred: Linux, Prometheus, Helm. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Platform Engineer",
+      "required_skills": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Docker"
+      ],
+      "preferred_skills": [
+        "Linux",
+        "Prometheus",
+        "Helm"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J03",
+    "text": "Hiring a Frontend Engineer in Hyderabad. Seniority: Mid. Minimum 3 years of relevant work. Required: React, TypeScript, CSS, Accessibility. Preferred: Vite, Testing Library, HTML. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Frontend Engineer",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "preferred_skills": [
+        "Vite",
+        "Testing Library",
+        "HTML"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J04",
+    "text": "Hiring a ML Engineer in Mumbai. Seniority: Mid. Minimum 3 years of relevant work. Required: Python, PyTorch, Information Retrieval, Pandas. Preferred: FastAPI, FAISS, Docker. Equivalent experience is welcome.",
+    "profile": {
+      "title": "ML Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "Information Retrieval",
+        "Pandas"
+      ],
+      "preferred_skills": [
+        "FastAPI",
+        "FAISS",
+        "Docker"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J05",
+    "text": "Hiring a Security Engineer in Delhi. Seniority: Mid. Minimum 3 years of relevant work. Required: Threat Modeling, SIEM, IAM, Incident Response. Preferred: Python, Linux, Cloud Security. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Security Engineer",
+      "required_skills": [
+        "Threat Modeling",
+        "SIEM",
+        "IAM",
+        "Incident Response"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Linux",
+        "Cloud Security"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J06",
+    "text": "Hiring a Product Designer in Chennai. Seniority: Mid. Minimum 3 years of relevant work. Required: Figma, User Research, Accessibility, Prototyping. Preferred: Interaction Design, Design Systems. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Product Designer",
+      "required_skills": [
+        "Figma",
+        "User Research",
+        "Accessibility",
+        "Prototyping"
+      ],
+      "preferred_skills": [
+        "Interaction Design",
+        "Design Systems"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J07",
+    "text": "Hiring a Analytics Engineer in Pune. Seniority: Mid. Minimum 3 years of relevant work. Required: SQL, dbt, Snowflake, Tableau. Preferred: Python, Power BI, Data Modeling. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Analytics Engineer",
+      "required_skills": [
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Tableau"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Power BI",
+        "Data Modeling"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J08",
+    "text": "Hiring a Backend Engineer in Bengaluru. Seniority: Mid. Minimum 3 years of relevant work. Required: Python, FastAPI, PostgreSQL, Redis. Preferred: Docker, SQL, Celery. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Backend Engineer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "SQL",
+        "Celery"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J09",
+    "text": "Hiring a Mobile Engineer in Hyderabad. Seniority: Mid. Minimum 3 years of relevant work. Required: Kotlin, Swift, Compose, SwiftUI. Preferred: React Native, TypeScript. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Mobile Engineer",
+      "required_skills": [
+        "Kotlin",
+        "Swift",
+        "Compose",
+        "SwiftUI"
+      ],
+      "preferred_skills": [
+        "React Native",
+        "TypeScript"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J10",
+    "text": "Hiring a QA Engineer in Mumbai. Seniority: Mid. Minimum 3 years of relevant work. Required: Playwright, Python, Testing Library, Selenium. Preferred: API Testing, SQL. Equivalent experience is welcome.",
+    "profile": {
+      "title": "QA Engineer",
+      "required_skills": [
+        "Playwright",
+        "Python",
+        "Testing Library",
+        "Selenium"
+      ],
+      "preferred_skills": [
+        "API Testing",
+        "SQL"
+      ],
+      "minimum_years": 3,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Mid"
+    }
+  },
+  {
+    "id": "J11",
+    "text": "Hiring a Junior Data Engineer in Delhi. Seniority: Junior. Minimum 1 years of relevant work. Required: Python, SQL, Airflow. Preferred: Spark, Snowflake, dbt, Kafka. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Data Engineer",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Airflow"
+      ],
+      "preferred_skills": [
+        "Spark",
+        "Snowflake",
+        "dbt",
+        "Kafka"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J12",
+    "text": "Hiring a Junior Platform Engineer in Chennai. Seniority: Junior. Minimum 1 years of relevant work. Required: Kubernetes, Terraform, AWS. Preferred: Docker, Linux, Prometheus, Helm. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Platform Engineer",
+      "required_skills": [
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "Linux",
+        "Prometheus",
+        "Helm"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J13",
+    "text": "Hiring a Junior Frontend Engineer in Pune. Seniority: Junior. Minimum 1 years of relevant work. Required: React, TypeScript, CSS. Preferred: Accessibility, Vite, Testing Library, HTML. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Frontend Engineer",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS"
+      ],
+      "preferred_skills": [
+        "Accessibility",
+        "Vite",
+        "Testing Library",
+        "HTML"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J14",
+    "text": "Hiring a Junior ML Engineer in Bengaluru. Seniority: Junior. Minimum 1 years of relevant work. Required: Python, PyTorch, Information Retrieval. Preferred: Pandas, FastAPI, FAISS, Docker. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior ML Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "Information Retrieval"
+      ],
+      "preferred_skills": [
+        "Pandas",
+        "FastAPI",
+        "FAISS",
+        "Docker"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J15",
+    "text": "Hiring a Junior Security Engineer in Hyderabad. Seniority: Junior. Minimum 1 years of relevant work. Required: Threat Modeling, SIEM, IAM. Preferred: Incident Response, Python, Linux, Cloud Security. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Security Engineer",
+      "required_skills": [
+        "Threat Modeling",
+        "SIEM",
+        "IAM"
+      ],
+      "preferred_skills": [
+        "Incident Response",
+        "Python",
+        "Linux",
+        "Cloud Security"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J16",
+    "text": "Hiring a Junior Product Designer in Mumbai. Seniority: Junior. Minimum 1 years of relevant work. Required: Figma, User Research, Accessibility. Preferred: Prototyping, Interaction Design, Design Systems. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Product Designer",
+      "required_skills": [
+        "Figma",
+        "User Research",
+        "Accessibility"
+      ],
+      "preferred_skills": [
+        "Prototyping",
+        "Interaction Design",
+        "Design Systems"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J17",
+    "text": "Hiring a Junior Analytics Engineer in Delhi. Seniority: Junior. Minimum 1 years of relevant work. Required: SQL, dbt, Snowflake. Preferred: Tableau, Python, Power BI, Data Modeling. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Analytics Engineer",
+      "required_skills": [
+        "SQL",
+        "dbt",
+        "Snowflake"
+      ],
+      "preferred_skills": [
+        "Tableau",
+        "Python",
+        "Power BI",
+        "Data Modeling"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J18",
+    "text": "Hiring a Junior Backend Engineer in Chennai. Seniority: Junior. Minimum 1 years of relevant work. Required: Python, FastAPI, PostgreSQL. Preferred: Redis, Docker, SQL, Celery. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Backend Engineer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "preferred_skills": [
+        "Redis",
+        "Docker",
+        "SQL",
+        "Celery"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J19",
+    "text": "Hiring a Junior Mobile Engineer in Pune. Seniority: Junior. Minimum 1 years of relevant work. Required: Kotlin, Swift, Compose. Preferred: SwiftUI, React Native, TypeScript. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior Mobile Engineer",
+      "required_skills": [
+        "Kotlin",
+        "Swift",
+        "Compose"
+      ],
+      "preferred_skills": [
+        "SwiftUI",
+        "React Native",
+        "TypeScript"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J20",
+    "text": "Hiring a Junior QA Engineer in Bengaluru. Seniority: Junior. Minimum 1 years of relevant work. Required: Playwright, Python, Testing Library. Preferred: Selenium, API Testing, SQL. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Junior QA Engineer",
+      "required_skills": [
+        "Playwright",
+        "Python",
+        "Testing Library"
+      ],
+      "preferred_skills": [
+        "Selenium",
+        "API Testing",
+        "SQL"
+      ],
+      "minimum_years": 1,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Junior"
+    }
+  },
+  {
+    "id": "J21",
+    "text": "Hiring a Senior Data Engineer in Hyderabad. Seniority: Senior. Minimum 6 years of relevant work. Required: Python, SQL, Airflow, Spark. Preferred: Snowflake, dbt, Kafka. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Data Engineer",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Spark"
+      ],
+      "preferred_skills": [
+        "Snowflake",
+        "dbt",
+        "Kafka"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J22",
+    "text": "Hiring a Senior Platform Engineer in Mumbai. Seniority: Senior. Minimum 6 years of relevant work. Required: Kubernetes, Terraform, AWS, Docker. Preferred: Linux, Prometheus, Helm. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Platform Engineer",
+      "required_skills": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Docker"
+      ],
+      "preferred_skills": [
+        "Linux",
+        "Prometheus",
+        "Helm"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J23",
+    "text": "Hiring a Senior Frontend Engineer in Delhi. Seniority: Senior. Minimum 6 years of relevant work. Required: React, TypeScript, CSS, Accessibility. Preferred: Vite, Testing Library, HTML. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Frontend Engineer",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "preferred_skills": [
+        "Vite",
+        "Testing Library",
+        "HTML"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J24",
+    "text": "Hiring a Senior ML Engineer in Chennai. Seniority: Senior. Minimum 6 years of relevant work. Required: Python, PyTorch, Information Retrieval, Pandas. Preferred: FastAPI, FAISS, Docker. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior ML Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "Information Retrieval",
+        "Pandas"
+      ],
+      "preferred_skills": [
+        "FastAPI",
+        "FAISS",
+        "Docker"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J25",
+    "text": "Hiring a Senior Security Engineer in Pune. Seniority: Senior. Minimum 6 years of relevant work. Required: Threat Modeling, SIEM, IAM, Incident Response. Preferred: Python, Linux, Cloud Security. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Security Engineer",
+      "required_skills": [
+        "Threat Modeling",
+        "SIEM",
+        "IAM",
+        "Incident Response"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Linux",
+        "Cloud Security"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J26",
+    "text": "Hiring a Senior Product Designer in Bengaluru. Seniority: Senior. Minimum 6 years of relevant work. Required: Figma, User Research, Accessibility, Prototyping. Preferred: Interaction Design, Design Systems. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Product Designer",
+      "required_skills": [
+        "Figma",
+        "User Research",
+        "Accessibility",
+        "Prototyping"
+      ],
+      "preferred_skills": [
+        "Interaction Design",
+        "Design Systems"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J27",
+    "text": "Hiring a Senior Analytics Engineer in Hyderabad. Seniority: Senior. Minimum 6 years of relevant work. Required: SQL, dbt, Snowflake, Tableau. Preferred: Python, Power BI, Data Modeling. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Analytics Engineer",
+      "required_skills": [
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Tableau"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Power BI",
+        "Data Modeling"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J28",
+    "text": "Hiring a Senior Backend Engineer in Mumbai. Seniority: Senior. Minimum 6 years of relevant work. Required: Python, FastAPI, PostgreSQL, Redis. Preferred: Docker, SQL, Celery. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Backend Engineer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "SQL",
+        "Celery"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J29",
+    "text": "Hiring a Senior Mobile Engineer in Delhi. Seniority: Senior. Minimum 6 years of relevant work. Required: Kotlin, Swift, Compose, SwiftUI. Preferred: React Native, TypeScript. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior Mobile Engineer",
+      "required_skills": [
+        "Kotlin",
+        "Swift",
+        "Compose",
+        "SwiftUI"
+      ],
+      "preferred_skills": [
+        "React Native",
+        "TypeScript"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J30",
+    "text": "Hiring a Senior QA Engineer in Chennai. Seniority: Senior. Minimum 6 years of relevant work. Required: Playwright, Python, Testing Library, Selenium. Preferred: API Testing, SQL. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Senior QA Engineer",
+      "required_skills": [
+        "Playwright",
+        "Python",
+        "Testing Library",
+        "Selenium"
+      ],
+      "preferred_skills": [
+        "API Testing",
+        "SQL"
+      ],
+      "minimum_years": 6,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Senior"
+    }
+  },
+  {
+    "id": "J31",
+    "text": "Hiring a Lead Data Engineer in Pune. Seniority: Lead. Minimum 9 years of relevant work. Required: Python, SQL, Airflow, Spark. Preferred: Snowflake, dbt, Kafka. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Data Engineer",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Spark"
+      ],
+      "preferred_skills": [
+        "Snowflake",
+        "dbt",
+        "Kafka"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J32",
+    "text": "Hiring a Lead Platform Engineer in Bengaluru. Seniority: Lead. Minimum 9 years of relevant work. Required: Kubernetes, Terraform, AWS, Docker. Preferred: Linux, Prometheus, Helm. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Platform Engineer",
+      "required_skills": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Docker"
+      ],
+      "preferred_skills": [
+        "Linux",
+        "Prometheus",
+        "Helm"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J33",
+    "text": "Hiring a Lead Frontend Engineer in Hyderabad. Seniority: Lead. Minimum 9 years of relevant work. Required: React, TypeScript, CSS, Accessibility. Preferred: Vite, Testing Library, HTML. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Frontend Engineer",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "preferred_skills": [
+        "Vite",
+        "Testing Library",
+        "HTML"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J34",
+    "text": "Hiring a Lead ML Engineer in Mumbai. Seniority: Lead. Minimum 9 years of relevant work. Required: Python, PyTorch, Information Retrieval, Pandas. Preferred: FastAPI, FAISS, Docker. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead ML Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "Information Retrieval",
+        "Pandas"
+      ],
+      "preferred_skills": [
+        "FastAPI",
+        "FAISS",
+        "Docker"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J35",
+    "text": "Hiring a Lead Security Engineer in Delhi. Seniority: Lead. Minimum 9 years of relevant work. Required: Threat Modeling, SIEM, IAM, Incident Response. Preferred: Python, Linux, Cloud Security. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Security Engineer",
+      "required_skills": [
+        "Threat Modeling",
+        "SIEM",
+        "IAM",
+        "Incident Response"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Linux",
+        "Cloud Security"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Delhi",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J36",
+    "text": "Hiring a Lead Product Designer in Chennai. Seniority: Lead. Minimum 9 years of relevant work. Required: Figma, User Research, Accessibility, Prototyping. Preferred: Interaction Design, Design Systems. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Product Designer",
+      "required_skills": [
+        "Figma",
+        "User Research",
+        "Accessibility",
+        "Prototyping"
+      ],
+      "preferred_skills": [
+        "Interaction Design",
+        "Design Systems"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Chennai",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J37",
+    "text": "Hiring a Lead Analytics Engineer in Pune. Seniority: Lead. Minimum 9 years of relevant work. Required: SQL, dbt, Snowflake, Tableau. Preferred: Python, Power BI, Data Modeling. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Analytics Engineer",
+      "required_skills": [
+        "SQL",
+        "dbt",
+        "Snowflake",
+        "Tableau"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Power BI",
+        "Data Modeling"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Pune",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J38",
+    "text": "Hiring a Lead Backend Engineer in Bengaluru. Seniority: Lead. Minimum 9 years of relevant work. Required: Python, FastAPI, PostgreSQL, Redis. Preferred: Docker, SQL, Celery. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Backend Engineer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "preferred_skills": [
+        "Docker",
+        "SQL",
+        "Celery"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Bengaluru",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J39",
+    "text": "Hiring a Lead Mobile Engineer in Hyderabad. Seniority: Lead. Minimum 9 years of relevant work. Required: Kotlin, Swift, Compose, SwiftUI. Preferred: React Native, TypeScript. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead Mobile Engineer",
+      "required_skills": [
+        "Kotlin",
+        "Swift",
+        "Compose",
+        "SwiftUI"
+      ],
+      "preferred_skills": [
+        "React Native",
+        "TypeScript"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Hyderabad",
+      "seniority": "Lead"
+    }
+  },
+  {
+    "id": "J40",
+    "text": "Hiring a Lead QA Engineer in Mumbai. Seniority: Lead. Minimum 9 years of relevant work. Required: Playwright, Python, Testing Library, Selenium. Preferred: API Testing, SQL. Equivalent experience is welcome.",
+    "profile": {
+      "title": "Lead QA Engineer",
+      "required_skills": [
+        "Playwright",
+        "Python",
+        "Testing Library",
+        "Selenium"
+      ],
+      "preferred_skills": [
+        "API Testing",
+        "SQL"
+      ],
+      "minimum_years": 9,
+      "education": null,
+      "location": "Mumbai",
+      "seniority": "Lead"
+    }
+  }
+]

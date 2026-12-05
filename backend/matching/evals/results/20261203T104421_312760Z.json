@@ -1,0 +1,73 @@
+{
+  "encoder": "local",
+  "suite": "retrieval",
+  "labelled_pairs": 100,
+  "retrieval": {
+    "bm25": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9473,
+      "p95_ms": 21.6
+    },
+    "dense": {
+      "precision_at_5": 0.64,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9574,
+      "p95_ms": 9.37
+    },
+    "hybrid": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9579,
+      "p95_ms": 10.76
+    },
+    "evidence": {
+      "precision_at_5": 0.68,
+      "recall_at_20": 1.0,
+      "ndcg_at_10": 0.9935,
+      "p95_ms": 13.16
+    }
+  },
+  "calibration": {
+    "held_out": 50,
+    "high_confidence": 8,
+    "relevant_at_high_confidence": 1,
+    "brier": 0.0296
+  },
+  "feedback": {
+    "reviewed_pairs": 7,
+    "ranking": {
+      "bm25": {
+        "precision_at_5": 0.8,
+        "recall_at_20": 1.0,
+        "ndcg_at_10": 0.9526,
+        "p95_ms": 16.64
+      },
+      "dense": {
+        "precision_at_5": 0.84,
+        "recall_at_20": 1.0,
+        "ndcg_at_10": 0.9523,
+        "p95_ms": 23.28
+      },
+      "hybrid": {
+        "precision_at_5": 0.84,
+        "recall_at_20": 1.0,
+        "ndcg_at_10": 0.9497,
+        "p95_ms": 10.6
+      },
+      "evidence": {
+        "precision_at_5": 0.84,
+        "recall_at_20": 1.0,
+        "ndcg_at_10": 0.9952,
+        "p95_ms": 9.71
+      }
+    }
+  },
+  "commit": null,
+  "prompts": [
+    "agent-v1",
+    "parse-v1",
+    "rerank-v1"
+  ],
+  "timestamp": "2026-12-03T10:44:21.312760+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "encoder": "local",
+  "suite": "agent",
+  "labelled_pairs": 100,
+  "agent": {
+    "tasks": 3,
+    "passed": 3,
+    "success_rate": 1.0,
+    "provider_assisted": 1
+  },
+  "commit": null,
+  "prompts": [
+    "agent-v1",
+    "parse-v1",
+    "rerank-v1"
+  ],
+  "timestamp": "2026-12-03T10:41:56.133434+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "encoder": "local",
+  "suite": "parsing",
+  "labelled_pairs": 100,
+  "parsing": {
+    "requested": 30,
+    "valid": 30,
+    "fields": {
+      "skills": 1.0,
+      "prior_roles": 1.0,
+      "years": 1.0,
+      "education": 1.0,
+      "location": 1.0,
+      "seniority": 1.0
+    },
+    "accuracy": 1.0
+  },
+  "commit": null,
+  "prompts": [
+    "agent-v1",
+    "parse-v1",
+    "rerank-v1"
+  ],
+  "timestamp": "2026-12-03T10:45:20.058716+00:00"
+}

@@ -1,0 +1,22 @@
+[
+  {"message":"Only in Pune","expected":{"location":"Pune"}},
+  {"message":"Find someone in Bengaluru","expected":{"location":"Bengaluru"}},
+  {"message":"Only Mumbai","expected":{"location":"Mumbai"}},
+  {"message":"Candidates in Hyderabad","expected":{"location":"Hyderabad"}},
+  {"message":"Show profiles in Chennai","expected":{"location":"Chennai"}},
+  {"message":"Find Delhi profiles","expected":{"location":"Delhi"}},
+  {"message":"Find Python candidates","expected":{"skills":["python"]}},
+  {"message":"Candidates with K8s","expected":{"skills":["kubernetes"]}},
+  {"message":"Find people with ReactJS","expected":{"skills":["react"]}},
+  {"message":"Who knows Structured Query Language?","expected":{"skills":["sql"]}},
+  {"message":"People with 4+ years of experience","expected":{"minimum_years":4}},
+  {"message":"At least 6 years","expected":{"minimum_years":6}},
+  {"message":"Show junior profiles","expected":{"seniority":"Junior"}},
+  {"message":"Senior candidates only","expected":{"seniority":"Senior"}},
+  {"message":"Only those in Pune","previous":{"skills":["python"]},"expected":{"skills":["python"],"location":"Pune"}},
+  {"message":"Only Bengaluru now","previous":{"location":"Pune","minimum_years":3},"expected":{"location":"Bengaluru","minimum_years":3}},
+  {"message":"Compare C001 and C003","job":"J01","ids":["C001","C003"]},
+  {"message":"Show profile C004","ids":["C004"]},
+  {"message":"Shortlist C007 and C008","job":"J03","ids":["C007","C008"]},
+  {"message":"Only those in Pune","job":"J02","previous":{"skills":["kubernetes"]},"expected":{"skills":["kubernetes"],"location":"Pune"}}
+]
