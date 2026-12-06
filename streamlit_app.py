@@ -1,62 +1,72 @@
-"""Run TA Platform on Streamlit Community Cloud."""
+"""Streamlit Community Cloud entry point for TA Platform."""
 
-from contextlib import asynccontextmanager, suppress
+import logging
 from pathlib import Path
 
 import streamlit as st
-from starlette.datastructures import MutableHeaders
-from starlette.middleware import Middleware
+from streamlit.components.v1 import declare_component
+from streamlit.errors import StreamlitSecretNotFoundError
 
-# Load Cloud secrets before the backend reads its environment settings.
-with suppress(FileNotFoundError):
-    st.secrets.to_dict()
-
-from backend.app.ta import app as ta_app
+ASSETS = Path(__file__).resolve().parent / "frontend" / "streamlit_dist"
+LOGGER = logging.getLogger(__name__)
 
 
-class WorkspaceRoutes:
-    """Serve the React workspace and its API alongside the Streamlit home page."""
+@st.cache_resource
+def workspace_backend():
+    try:
+        st.secrets.to_dict()
+    except StreamlitSecretNotFoundError:
+        LOGGER.debug("Streamlit is running without a secrets file.")
 
-    def __init__(self, app):
-        self.app = app
+    from backend.app.ta import app, initialize_workspace
 
-    async def __call__(self, scope, receive, send):
-        path = scope.get("path", "")
-        if scope["type"] != "http":
-            await self.app(scope, receive, send)
-        elif path == "/workspace":
-            await self.serve_workspace(scope, receive, send)
-        elif path.startswith(("/assets/", "/api/ta/")):
-            await ta_app(scope, receive, send)
-        else:
-            await self.app(scope, receive, send)
-
-    @staticmethod
-    async def serve_workspace(scope, receive, send):
-        async def allow_same_origin_frame(message):
-            if message["type"] == "http.response.start":
-                headers = MutableHeaders(scope=message)
-                policy = headers.get("Content-Security-Policy")
-                if policy:
-                    headers["X-Frame-Options"] = "SAMEORIGIN"
-                    headers["Content-Security-Policy"] = policy.replace(
-                        "frame-ancestors 'none'", "frame-ancestors 'self'"
-                    )
-            await send(message)
-
-        await ta_app({**scope, "path": "/", "raw_path": b"/"}, receive, allow_same_origin_frame)
+    initialize_workspace()
+    return app
 
 
-@asynccontextmanager
-async def lifespan(_):
-    print("TA Platform: starting workspace backend", flush=True)
-    async with ta_app.router.lifespan_context(ta_app):
-        print("TA Platform: workspace backend ready", flush=True)
-        yield
+def handle_request():
+    request = st.session_state.get("ta_workspace")
+    if not isinstance(request, dict) or not isinstance(request.get("id"), str):
+        return
+    request_id = request["id"]
+    previous = st.session_state.get("workspace_reply")
+    if previous and previous["id"] == request_id:
+        return
+
+    from backend.app.streamlit_bridge import reply
+
+    status, payload, token = reply(
+        workspace_backend(), request,
+        token=st.session_state.get("workspace_token"),
+        client_ip=st.context.ip_address or "127.0.0.1",
+    )
+    st.session_state.workspace_token = token
+    st.session_state.workspace_reply = {"id": request_id, "status": status, "payload": payload}
 
 
-app = st.App(
-    str(Path(__file__).with_name("streamlit_home.py")),
-    middleware=[Middleware(WorkspaceRoutes)],
-    lifespan=lifespan,
-)
+def main():
+    st.set_page_config(page_title="TA Platform", layout="wide")
+    if not (ASSETS / "index.html").is_file():
+        st.error("The React workspace bundle is missing. Run npm --prefix frontend run build:streamlit.")
+        st.stop()
+
+    try:
+        workspace_backend()
+    except Exception:
+        LOGGER.exception("TA Platform backend startup failed")
+        st.error("TA Platform could not start. See the deployment logs for details.")
+        st.stop()
+
+    st.html("""
+    <style>
+    .stMainBlockContainer { max-width: none; padding: 0; }
+    .stAppHeader { display: none; }
+    iframe[title$=".ta_workspace"] { display: block; height: 100dvh !important; }
+    </style>
+    """)
+    component = declare_component("ta_workspace", path=ASSETS)
+    component(reply=st.session_state.get("workspace_reply"), key="ta_workspace", on_change=handle_request)
+
+
+if __name__ == "__main__":
+    main()

@@ -72,7 +72,7 @@ The tests exercise local APIs without contacting Microsoft or NVIDIA. To enable 
 
 ## Deployment and proposal coverage
 
-For a Streamlit Community Cloud demo, use `streamlit_app.py` as the entry point. See the [Streamlit deployment instructions](docs/deployment.md#streamlit-community-cloud).
+For the React demo on Streamlit Community Cloud, use `streamlit_app.py` as the entry point. See the [Streamlit deployment instructions](docs/deployment.md#streamlit-community-cloud).
 
 See [deployment and acceptance notes](docs/deployment.md) for the supported application workflows and the Microsoft tenant, migration, and production acceptance dependencies.
 

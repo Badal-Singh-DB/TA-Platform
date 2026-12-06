@@ -134,6 +134,18 @@ export function RecordDialog({ kind, record, parent, access, onClose, onOpen, on
       setItem(await api(base)); setRevision(previous => previous + 1); onSaved("Document attached");
     });
   }
+  function download(event, doc) {
+    if (import.meta.env.MODE !== "streamlit") return;
+    event.preventDefault();
+    mutate(async () => {
+      const blob = await api(base + "/documents/" + doc.id, { binary: true });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = doc.filename;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    });
+  }
   return <Dialog title={item ? item.title : "New " + module.one} onClose={onClose}>
     {item && <div className="record-meta"><span>{item.reference}</span><Status value={item.status} /></div>}
     {!editing && <div className="tabs drawer-tabs">{tabs.map(name => <button key={name} className={name === tab ? "tab active" : "tab"} onClick={() => { setTab(name); setError(""); }}>{name}</button>)}</div>}
@@ -166,7 +178,8 @@ export function RecordDialog({ kind, record, parent, access, onClose, onOpen, on
         {tab === "Documents" && <><p>Attach PDF, DOCX, or text files up to 8 MB.</p>
           {canEdit && <label className="button secondary file-label"><Upload size={16} /> Attach document<input type="file" accept=".pdf,.docx,.txt" onChange={upload} disabled={busy} /></label>}
           {documents.error && <p className="error">{documents.error}</p>}
-          {documents.data?.map(doc => <a key={doc.id} className="document-link" href={"/api/ta" + base + "/documents/" + doc.id}><FileText size={18} />{doc.filename}</a>)}
+          {documents.data?.map(doc => <a key={doc.id} className="document-link" href={import.meta.env.MODE === "streamlit" ? "#" : "/api/ta" + base + "/documents/" + doc.id}
+            onClick={event => download(event, doc)}><FileText size={18} />{doc.filename}</a>)}
           {documents.data?.length === 0 && <p className="empty">No documents attached.</p>}</>}
         {tab === "History" && <>{history.error && <p className="error">{history.error}</p>}{history.data?.map((entry, index) =>
           <article className="history-entry" key={index}><strong>{entry.from && entry.from !== entry.to ? entry.from + " → " + entry.to : entry.to}</strong>

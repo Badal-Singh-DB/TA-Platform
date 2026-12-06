@@ -6,13 +6,15 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:streamlit": "vite build --mode streamlit --base ./ --outDir streamlit_dist"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",
     "lucide-react": "^0.468.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "streamlit-component-lib": "2.0.0",
     "vite": "^6.0.7"
   }
 }

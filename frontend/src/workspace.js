@@ -8,7 +8,9 @@ export const query = values => new URLSearchParams(Object.entries(values).filter
 export async function api(path, options = {}) {
   const headers = { "X-TA-Client": "workspace", ...options.headers };
   if (options.body && !(options.body instanceof FormData)) headers["Content-Type"] = "application/json";
-  const response = await fetch("/api/ta" + path, { ...options, headers });
+  const response = import.meta.env.MODE === "streamlit"
+    ? await (await import("./streamlit")).requestFromStreamlit(path, options)
+    : await fetch("/api/ta" + path, { ...options, headers });
   if (!response.ok) {
     const payload = await response.json().catch(() => ({}));
     const detail = Array.isArray(payload.detail)
@@ -18,6 +20,7 @@ export async function api(path, options = {}) {
     error.status = response.status;
     throw error;
   }
+  if (options.binary) return response.blob();
   return response.status === 204 ? null : response.json();
 }
 

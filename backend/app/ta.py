@@ -21,8 +21,7 @@ BUILD = Path(__file__).resolve().parents[2] / "frontend" / "dist"
 REPORTING = {"Admin", "Team Lead", "Leadership", "Finance"}
 
 
-@asynccontextmanager
-async def lifespan(_):
+def initialize_workspace():
     if not settings.ta_demo and (not settings.ta_secure_cookies or not settings.ta_database_url.startswith("postgresql")):
         raise RuntimeError("Production requires PostgreSQL and secure cookies.")
     Base.metadata.create_all(engine)
@@ -39,6 +38,11 @@ async def lifespan(_):
                     raise RuntimeError("Configure the initial administrator.")
                 db.add(Account(email=settings.ta_admin_email.lower(), name="Workspace Admin", role="Admin",
                                password=password_hash(password) if password else "", entra_subject=subject or None))
+
+
+@asynccontextmanager
+async def lifespan(_):
+    initialize_workspace()
     yield
 
 

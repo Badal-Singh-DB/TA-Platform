@@ -32,12 +32,19 @@ jobs:
       - run: python -m backend.matching.evals.run --suite all
       - run: npm --prefix frontend ci
       - run: npm --prefix frontend run build
-      - name: Verify Streamlit serves the React app
+      - run: npm --prefix frontend run build:streamlit
+      - name: Verify the Streamlit component bundle is committed
         run: |
-          python -m streamlit run streamlit_app.py --server.headless true --server.address 127.0.0.1 --server.port 8501 > "$RUNNER_TEMP/streamlit.log" 2>&1 &
-          streamlit_pid=$!
-          trap 'kill "$streamlit_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/streamlit.log"' EXIT
-          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
-          curl --fail --silent --show-error http://127.0.0.1:8501/ | grep -F '<title>Streamlit</title>'
-          curl --fail --silent --show-error http://127.0.0.1:8501/workspace | grep -F '<title>TA Platform</title>'
-          curl --fail --silent --show-error http://127.0.0.1:8501/api/ta/health | grep -F '"status":"ok"'
+          git diff --exit-code -- frontend/streamlit_dist
+          test -z "$(git ls-files --others --exclude-standard -- frontend/streamlit_dist)"
+      - name: Verify Streamlit initializes the workspace component
+        run: |
+          python - <<'PYTHON'
+          from streamlit.testing.v1 import AppTest
+
+          app = AppTest.from_file("streamlit_app.py").run(timeout=30)
+          assert not app.exception
+          components = app.get("component_instance")
+          assert len(components) == 1
+          assert components[0].proto.component_name.endswith(".ta_workspace")
+          PYTHON
