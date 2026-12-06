@@ -34,6 +34,21 @@ The first invocation validates without committing and reports read, valid, and r
 
 Client and recruiter assignments, sourceable requisitions, candidate and interview workflows, offer reissue, placements, audit history, scoped agency views and operational reports are implemented in the application. The agency joining event is persisted for delivery. Tenant configuration and acceptance for Entra, SharePoint, Forms, Power BI and Power Automate remain outstanding, along with native Dataverse, a client-specific historical migration, approved scoring and staffing formulae, and client production deployment. Local reports use configurable headcount targets and a simple capacity difference. Configure a separate production environment and validate access with the actual user and agency provisioning model before using live candidate data.
 
+## Streamlit Community Cloud
+
+Deploy the React demo from the [Streamlit Community Cloud dashboard](https://share.streamlit.io/). Select repository `Badal-Singh-DB/TA-Platform`, branch `main`, and main file `streamlit_app.py`. Choose Python 3.12 under Advanced settings. Streamlit starts the existing FastAPI app alongside its own server endpoints and serves the compiled React workspace at the app URL.
+
+The demo starts with synthetic data in SQLite. Cloud storage may reset on redeploy or restart. Use only synthetic data in this deployment. If enabling NVIDIA features, add `NVIDIA_API_KEY` in the app's [Secrets settings](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management). Set `TA_SECURE_COOKIES = "true"` there for the hosted HTTPS app.
+
+Run the same entry point locally from the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m streamlit run streamlit_app.py
+```
+
+The Cloud checkout includes `frontend/dist`. After changing the React source, run `npm --prefix frontend ci` and `npm --prefix frontend run build`, then commit the updated bundle with the source.
+
 ## Portfolio demo hosting
 
 Run `docker compose up --build` from the project root and open `http://127.0.0.1:8080`. Compose uses a local SQLite volume and reads `NVIDIA_API_KEY` from your local environment or ignored `.env` file.

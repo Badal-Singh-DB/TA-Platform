@@ -5,6 +5,8 @@ __pycache__/
 .pytest_cache/
 node_modules/
 dist/
+!/frontend/dist/
+.streamlit/secrets.toml
 .DS_Store
 *.db
 *.db-shm

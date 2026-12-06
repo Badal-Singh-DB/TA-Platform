@@ -18,16 +18,25 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: backend/requirements.txt
+          cache-dependency-path: |
+            requirements.txt
+            backend/requirements.txt
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
           cache-dependency-path: frontend/package-lock.json
-      - run: python -m pip install -r backend/requirements.txt ruff==0.17.6
+      - run: python -m pip install -r requirements.txt ruff==0.17.6
       - run: python -m ruff check backend/matching backend/tests/test_matching.py
       - run: python -m pytest -q
       - run: python -m backend.matching.evals.run --suite all
       - run: npm --prefix frontend ci
       - run: npm --prefix frontend run build
-
+      - name: Verify Streamlit serves the React app
+        run: |
+          python -m streamlit run streamlit_app.py --server.headless true --server.address 127.0.0.1 --server.port 8501 > "$RUNNER_TEMP/streamlit.log" 2>&1 &
+          streamlit_pid=$!
+          trap 'kill "$streamlit_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/streamlit.log"' EXIT
+          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
+          curl --fail --silent --show-error http://127.0.0.1:8501/ | grep -F '<title>TA Platform</title>'
+          curl --fail --silent --show-error http://127.0.0.1:8501/api/ta/health | grep -F '"status":"ok"'

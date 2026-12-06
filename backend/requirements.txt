@@ -1,5 +1,5 @@
-fastapi==0.115.6
-uvicorn[standard]==0.34.0
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
 sqlalchemy==2.0.52
 psycopg[binary]==3.2.13
 pydantic-settings==2.7.1
