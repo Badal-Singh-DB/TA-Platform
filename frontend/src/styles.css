@@ -88,6 +88,8 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
+/* Streamlit injects its own body colors when the component receives a theme. */
+:root[data-theme] body { color: var(--ink); background-color: var(--canvas); }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.2; }
 p { line-height: 1.55; }
