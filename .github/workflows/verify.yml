@@ -38,5 +38,6 @@ jobs:
           streamlit_pid=$!
           trap 'kill "$streamlit_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/streamlit.log"' EXIT
           curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:8501/_stcore/health
-          curl --fail --silent --show-error http://127.0.0.1:8501/ | grep -F '<title>TA Platform</title>'
+          curl --fail --silent --show-error http://127.0.0.1:8501/ | grep -F '<title>Streamlit</title>'
+          curl --fail --silent --show-error http://127.0.0.1:8501/workspace | grep -F '<title>TA Platform</title>'
           curl --fail --silent --show-error http://127.0.0.1:8501/api/ta/health | grep -F '"status":"ok"'

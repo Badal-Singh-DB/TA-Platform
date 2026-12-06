@@ -36,7 +36,7 @@ Client and recruiter assignments, sourceable requisitions, candidate and intervi
 
 ## Streamlit Community Cloud
 
-Deploy the React demo from the [Streamlit Community Cloud dashboard](https://share.streamlit.io/). Select repository `Badal-Singh-DB/TA-Platform`, branch `main`, and main file `streamlit_app.py`. Choose Python 3.12 under Advanced settings. Streamlit starts the existing FastAPI app alongside its own server endpoints and serves the compiled React workspace at the app URL.
+Deploy the React demo from the [Streamlit Community Cloud dashboard](https://share.streamlit.io/). Select repository `Badal-Singh-DB/TA-Platform`, branch `main`, and main file `streamlit_app.py`. Choose Python 3.12 under Advanced settings. The app URL opens a Streamlit page that embeds the React workspace. Use **Open full-screen workspace** to go directly to the React app at /workspace. Streamlit runs the FastAPI backend on the same origin. The Cloud logs show when the workspace backend starts and is ready.
 
 The demo starts with synthetic data in SQLite. Cloud storage may reset on redeploy or restart. Use only synthetic data in this deployment. If enabling NVIDIA features, add `NVIDIA_API_KEY` in the app's [Secrets settings](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management). Set `TA_SECURE_COOKIES = "true"` there for the hosted HTTPS app.
 
